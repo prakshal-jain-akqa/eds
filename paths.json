@@ -1,0 +1,7 @@
+{
+  "mappings": [
+    "/content/eds/:/",
+    "/content/eds/configuration:/.helix/config.json"
+  ],
+  "includes": ["/content/eds/", "/content/dam/eds/"]
+}
